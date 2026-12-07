@@ -33,9 +33,7 @@ nav {
     font-weight: bold;
 }
 
-.logo img {
-    object-fit: contain;
-}
+
 
 .nav-links {
     display: flex;

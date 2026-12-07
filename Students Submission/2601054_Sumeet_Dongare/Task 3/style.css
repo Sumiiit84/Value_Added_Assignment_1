@@ -192,9 +192,7 @@ body {
     border-right: 1px solid #dddded;
 }
 
-.search-item:nth-child(3) {
-    border: none;
-}
+
 
 .search-icon {
     font-size: 27px;

@@ -416,29 +416,6 @@ body {
 }
 
 
-/* Responsive Design */
-
-@media (max-width: 1000px) {
-
-    .sidebar {
-        width: 180px;
-        padding: 20px 12px;
-    }
-
-    .stats {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .dashboard-bottom {
-        grid-template-columns: 1fr;
-    }
-
-    .welcome-text h2 {
-        font-size: 24px;
-    }
-
-}
-
 @media (max-width: 700px) {
 
     .sidebar {
